@@ -22,6 +22,10 @@ Once compiled, the pension calculator should be visible which will have 4 inputs
 As these values are populated and the save button is clicked, a caluclation will appear underneath the calculator summing total monthly and annual contribution towards pension.
 A Graph will also become available which will visualise pension contribution over time based on the inputted values as well as a visualisation of how the total invested amount will decrease over time once retirement starts. A third line is also shown; this demonstrates the pension contributions required for the desired annual income which was inputted.
 
+## Running tests
+
+A script has been added to run the unit tests. Run `npm run test` in a terminal of your choice to view the results.
+
 ## Application Structure
 
 As mentioned, the application has been broken into several directories to serve ease of development: 
