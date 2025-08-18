@@ -43,3 +43,5 @@ Error Handling: The inputs do not have error handling on them when information i
 Responsiveness: The library chosen to display the graph `chart.js` does not respond well to changing the screen size manually and alters the graph when it is displayed. Although this is an edge case concern - This would be something I would revisit given more time.
 
 Further Testing: Due to the number of components and this being the main red route of the application - I would at minimum integration test the pension calculator and assert values to what I would expect them to be to ensure confidence.
+
+UX Concerns: Before inputting any values, all results show 0 - with some components not displaying. I would have considering some initial loading components with some messaging that these would be available once inputs have been made.
