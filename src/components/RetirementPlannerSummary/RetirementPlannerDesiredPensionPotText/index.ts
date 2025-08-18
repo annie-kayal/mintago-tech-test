@@ -1,0 +1,1 @@
+export { RetirementPlannerDesiredPensionPotText } from './RetirementPlannerDesiredPensionPotText'
